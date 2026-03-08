@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+
+# FAISS index (regenerated on run)
+data/index/*.faiss
+data/index/*.json
+
+# Uploaded images
+data/uploads/*
+!data/uploads/.gitkeep
+data/images/*
+!data/images/.gitkeep
+
+# Keep index dir
+!data/index/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

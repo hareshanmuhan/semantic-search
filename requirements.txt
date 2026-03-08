@@ -1,0 +1,12 @@
+torch>=2.0.0
+torchvision>=0.15.0
+openai-clip @ git+https://github.com/openai/CLIP.git
+faiss-gpu>=1.7.4          # Use faiss-cpu if no NVIDIA GPU
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+streamlit>=1.32.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+requests>=2.31.0
+python-multipart>=0.0.9   # Required for FastAPI file uploads
